@@ -1,0 +1,13 @@
+version: 2
+
+sources:
+  - name: tenet_raw                        # ← this is the source name
+    database: TENET_HEALTHCARE_PROJECT     # ← your Snowflake database
+    schema: TENET_RAW_DATA_SCHEMA          # ← your Bronze schema
+    tables:
+      - name: TENET_RAW_CLAIMS             # ← exact table name in Snowflake
+      - name: TENET_RAW_PATIENTS
+      - name: TENET_RAW_DIAGNOSIS
+      - name: TENET_RAW_PROCEDURES
+      - name: TENET_RAW_ELIGIBILITY
+      - name: TENET_RAW_PROVIDERS

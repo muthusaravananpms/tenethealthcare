@@ -1,0 +1,26 @@
+aws_dbt_snowflake_project:
+  outputs:
+    dev:
+      account: YONHAPF-ZH25808
+      database: BOOKINGPROJECT
+      password: Snowflakes@123
+      role: ACCOUNTADMIN
+      schema: STAGING
+      threads: 1
+      type: snowflake
+      user: MUTHUSARAVANAN
+      warehouse: COMPUTE_WH
+  target: dev
+tenethcp:
+  outputs:
+    dev:
+      account: YONHAPF-ZH25808
+      database: TENET_HEALTHCARE_PROJECT
+      password: Snowflakes@123
+      role: ACCOUNTADMIN
+      schema: TENET_DBT_TRANSFORM
+      threads: 1
+      type: snowflake
+      user: MUTHUSARAVANAN
+      warehouse: TENET_HEALTHCARE_WH
+  target: dev

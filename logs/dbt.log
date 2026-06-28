@@ -1,0 +1,55 @@
+[0m20:57:04.581956 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F734CE9990>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F734C3F910>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F734C3CFD0>]}
+
+
+============================== 20:57:05.005230 | 4e1e4d5d-afcc-4fc3-8d13-3645fc5873b6 ==============================
+[0m20:57:05.005230 [info ] [MainThread]: Running with dbt=1.11.11
+[0m20:57:05.020868 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\pmsar\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'invocation_command': 'dbt init', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m20:58:05.592479 [debug] [MainThread]: Starter project path: C:\Users\pmsar\Desktop\tenethealthcare\.venv\Lib\site-packages\dbt\include\starter_project
+[0m20:58:05.865728 [info ] [MainThread]: 
+Your new dbt project "tenethcp" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m20:58:05.881383 [info ] [MainThread]: Setting up your profile.
+[0m21:00:03.297217 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m21:00:03.297217 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m21:00:03.297217 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m21:11:47.730303 [info ] [MainThread]: Profile tenethcp written to C:\Users\pmsar\.dbt\profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m21:11:47.756779 [debug] [MainThread]: Command `dbt init` succeeded at 21:11:47.756779 after 883.49 seconds
+[0m21:11:47.760266 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F734C4AF10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F72CFF2810>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F734CF8BD0>]}
+[0m21:11:47.767372 [debug] [MainThread]: Flushing usage events
+[0m21:11:50.901532 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m18:29:22.818173 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020FB5980090>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020FB6A5F810>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020FB6A5F8D0>]}
+
+
+============================== 18:29:22.849439 | 82e0b284-d585-46ad-bd4c-c66f62eb3041 ==============================
+[0m18:29:22.849439 [info ] [MainThread]: Running with dbt=1.11.11
+[0m18:29:22.849439 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\pmsar\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'use_colors': 'True', 'invocation_command': 'dbt debug', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m18:29:23.003792 [info ] [MainThread]: dbt version: 1.11.11
+[0m18:29:23.003792 [info ] [MainThread]: python version: 3.11.9
+[0m18:29:23.019419 [info ] [MainThread]: python path: C:\Users\pmsar\Desktop\tenethealthcare\.venv\Scripts\python.exe
+[0m18:29:23.019419 [info ] [MainThread]: os info: Windows-10-10.0.22631-SP0
+[0m18:29:25.443980 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m18:29:25.443980 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m18:29:25.443980 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m18:29:25.743198 [info ] [MainThread]: Using profiles dir at C:\Users\pmsar\.dbt
+[0m18:29:25.743198 [info ] [MainThread]: Using profiles.yml file at C:\Users\pmsar\.dbt\profiles.yml
+[0m18:29:25.743198 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\pmsar\Desktop\tenethealthcare\dbt_project.yml
+[0m18:29:25.743198 [error] [MainThread]: Encountered an error:
+Internal Error
+  Profile should not be None if loading profile completed
+[0m18:29:25.758184 [debug] [MainThread]: Command `dbt debug` failed at 18:29:25.758184 after 3.27 seconds
+[0m18:29:25.761367 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020FB6A5F090>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020FB6A5F850>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020FB6A65710>]}
+[0m18:29:25.763582 [debug] [MainThread]: Flushing usage events
+[0m18:29:29.159748 [debug] [MainThread]: An error was encountered while trying to flush usage events
